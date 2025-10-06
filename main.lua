@@ -1,5 +1,5 @@
 
-local json = require("dkjson")
+local json = require("utils.dkjson")
 local quad = {}         -- 用于存放角色移动的各帧，共4帧
 local currentFrame = 1
 local frameDur = 0.15   -- 每帧持续时间，秒
